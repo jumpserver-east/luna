@@ -9070,17 +9070,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jquery@npm:>=1.4.4":
-  version: 3.6.1
-  resolution: "jquery@npm:3.6.1"
-  checksum: 10c0/5867ba6c9f4eecb8e55965288799b2569f83cdac5f97602d6ae17959c3ff17e728dc7c6f75e607e00d235bfb41d6c730b61953a0052046e67784e2fb5edd151c
-  languageName: node
-  linkType: hard
-
-"jquery@npm:^3.7.1":
-  version: 3.7.1
-  resolution: "jquery@npm:3.7.1"
-  checksum: 10c0/808cfbfb758438560224bf26e17fcd5afc7419170230c810dd11f5c1792e2263e2970cca8d659eb84fcd9acc301edb6d310096e450277d54be4f57071b0c82d9
+"jquery@npm:^3.8.0":
+  version: 3.8.0
+  resolution: "jquery@npm:3.8.0"
+  checksum: 10c0/e9e8b764042dd19adcfadb311b01d4d77a8c0094b70fd54c9310ed692d6aad0b5ffd1ad3759a8b453117c57327f33a15829b66dbff37c9ed446d8c06e1169cb0
   languageName: node
   linkType: hard
 
@@ -9718,7 +9711,7 @@ __metadata:
     font-awesome: "npm:^4.7.0"
     jasmine-core: "npm:^5.1.1"
     jasmine-spec-reporter: "npm:^7.0.0"
-    jquery: "npm:^3.7.1"
+    jquery: "npm:^3.8.0"
     jsencrypt: "npm:^3.5.4"
     karma: "npm:^6.4.2"
     karma-chrome-launcher: "npm:^3.2.0"
